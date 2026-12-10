@@ -1,91 +1,248 @@
-<<<<<<< HEAD
-# IBM Telco Customer Churn Prediction
-[![Made with Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-orange?logo=Jupyter)](https://jupyter.org/try) [![Open in HTML](https://img.shields.io/badge/Html-Open%20Notebook-blue?logo=HTML5)](https://nbviewer.org/github/ahmedshahriar/Customer-Churn-Prediction/blob/main/Telco-Customer-Churn-Prediction.html) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ahmedshahriar/Customer-Churn-Prediction/main) [![Live in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io//ahmedshahriar/Telco-Customer-Churn-Prediction-Streamlit-App/main/app.py)
 
-The objective of this notebook is to present an extensive analysis of the **IBM Customer Churn Dataset** and to predict the customer churn rate.
+# Customer Churn Prediction Using Machine Learning
 
-### Dataset Source 
+## Project Overview
 
-* [Kaggle Dataset URL](https://www.kaggle.com/blastchar/telco-customer-churn)
-* [GitHub Dataset URL](https://github.com/IBM/telco-customer-churn-on-icp4d/tree/master/data)
+Customer Churn Prediction is a Machine Learning project designed to identify telecom customers who are likely to discontinue their services. By analyzing customer demographics, account information, and service usage patterns, this project helps businesses proactively identify potential churners, improve customer retention, and minimize revenue loss.
 
-### Streamlit App repository 
-* [Telco Customer Churn Prediction Streamlit App](https://github.com/ahmedshahriar/Telco-Customer-Churn-Prediction-Streamlit-App)
+The project utilizes advanced Gradient Boosting algorithms such as **CatBoost** and **LightGBM**, along with extensive Exploratory Data Analysis (EDA), Feature Engineering, and Hyperparameter Optimization to achieve effective prediction performance.
 
-### You can also view this notebook on kaggle
-1. [Churn Prediction I : EDA+Statistical Analysis](https://www.kaggle.com/ahmedshahriarsakib/churn-prediction-i-eda-statistical-analysis)
-2. [Churn Prediction II : Triple Boost Stacking+  Optuna](https://www.kaggle.com/ahmedshahriarsakib/churn-prediction-ii-triple-boost-stacking-optuna)
+## Project Features
 
-### This project also serves as assignments for the courses below - 
-1. [IBM Exploratory Data Analysis for Machine Learning](https://www.coursera.org/learn/ibm-exploratory-data-analysis-for-machine-learning?specialization=ibm-machine-learning)
-2. [IBM Supervised Machine Learning: Classification](https://www.coursera.org/learn/supervised-machine-learning-classification?specialization=ibm-machine-learning)
+- Predict customer churn probability
+- Advanced Exploratory Data Analysis (EDA)
+- Data visualization and analysis
+- Feature engineering and preprocessing pipeline
+- CatBoost and LightGBM model training
+- Hyperparameter tuning using Optuna
+- Model evaluation using Accuracy, Precision, Recall, F1-Score, and ROC-AUC
+- Feature Importance Analysis
+- Business-focused insights for customer retention
 
-## Summary
+## Business Problem
 
-* Dataset mostly has categorical variables
-* Data is not normally distributed, performed Nonparametric Statistical tests
-* Performed statistical hypothesis test to check correlation , multicollinearity
-* Imbalanced dataset, did experiment with different sampling techniques(e.g stratifying, imblearn - SMOTE etc)
-* Tuned Hyperparameters using Optuna
-* Performed single level Stacking Ensemble with Triple Gradient boosting algorithms and classic algorithms
-* Number of months the customer has stayed with the company (tenure) and the contract term of the customer (contract) are the most important features that have strong correlation with churn of the customer
-* Results from statiscial hypotheses testing reflects similarity with model feature importance
-* With 80/20 train/test split triple boosting stacking ensemble model achieved an AUC of ~0.85
+Customer retention is significantly more cost-effective than acquiring new customers. Telecom companies face high customer attrition due to service issues, pricing concerns, and competitive offerings.
 
-### Built With
+This project helps organizations:
 
+- Identify customers at risk of churn
+- Understand key churn drivers
+- Improve customer retention strategies
+- Reduce customer acquisition costs
+- Increase customer lifetime value
+
+## Technologies Used
+
+### Programming Language
+
+- Python 3.10
+
+### Libraries
+
+| Category | Technologies |
+|---|---|
+| Data Manipulation | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn, Plotly |
+| Machine Learning | Scikit-learn |
+| Gradient Boosting | CatBoost, LightGBM |
+| Hyperparameter Optimization | Optuna |
+| Model Visualization | Graphviz |
+
+## Dataset Information
+
+**Dataset:** Telco Customer Churn Dataset
+
+| Attribute | Value |
+|---|---|
+| Records | 7,043 |
+| Features | 21 |
+| Target Variable | Churn (Yes / No) |
+| Problem Type | Binary Classification |
+
+### Important Features
+
+- Gender
+- Senior Citizen
+- Partner
+- Dependents
+- Tenure
+- Internet Service
+- Contract Type
+- Payment Method
+- Monthly Charges
+- Total Charges
+
+## Project Structure
+
+```text
+Customer-Churn-Prediction/
+│
+├── Telco-Customer-Churn-Prediction.ipynb
+├── Telco-Customer-Churn.csv
+├── requirements.txt
+│
+├── models/
+│
+├── outputs/
+│
+└── README.md
 ```
-optuna==2.10.0
-xgboost==0.90
-catboost==1.0.1
-lightgbm==2.2.3
-plotly==4.4.1
-scipy==1.7.1
-scikit-learn==0.22.2.post1
+
+## System Requirements
+
+### Hardware Requirements
+
+| Component | Requirement |
+|---|---|
+| Processor | Intel i5/i7 or equivalent |
+| Minimum RAM | 8 GB |
+| Recommended RAM | 16 GB |
+| Free Disk Space | 2 GB |
+| GPU | Optional NVIDIA GPU |
+
+### Software Requirements
+
+- Python 3.10
+- Jupyter Notebook / JupyterLab
+- VS Code / PyCharm (Optional)
+- Git
+
+## Dataset Setup
+
+Download or obtain the following dataset:
+
+**Telco-Customer-Churn.csv**
+
+Place the dataset in the project root directory:
+
+```text
+Customer-Churn-Prediction/
+│
+├── Telco-Customer-Churn-Prediction.ipynb
+├── Telco-Customer-Churn.csv
 ```
-=======
-# IBM Telco Customer Churn Prediction
-[![Made with Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-orange?logo=Jupyter)](https://jupyter.org/try) [![Open in HTML](https://img.shields.io/badge/Html-Open%20Notebook-blue?logo=HTML5)](https://nbviewer.org/github/ahmedshahriar/Customer-Churn-Prediction/blob/main/Telco-Customer-Churn-Prediction.html) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ahmedshahriar/Customer-Churn-Prediction/main) [![Live in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io//ahmedshahriar/Telco-Customer-Churn-Prediction-Streamlit-App/main/app.py)
 
-The objective of this notebook is to present an extensive analysis of the **IBM Customer Churn Dataset** and to predict the customer churn rate.
+For a custom dataset, replace the dataset path inside the notebook:
 
-### Dataset Source 
-
-* [Kaggle Dataset URL](https://www.kaggle.com/blastchar/telco-customer-churn)
-* [GitHub Dataset URL](https://github.com/IBM/telco-customer-churn-on-icp4d/tree/master/data)
-
-### Streamlit App repository 
-* [Telco Customer Churn Prediction Streamlit App](https://github.com/ahmedshahriar/Telco-Customer-Churn-Prediction-Streamlit-App)
-
-### You can also view this notebook on kaggle
-1. [Churn Prediction I : EDA+Statistical Analysis](https://www.kaggle.com/ahmedshahriarsakib/churn-prediction-i-eda-statistical-analysis)
-2. [Churn Prediction II : Triple Boost Stacking+  Optuna](https://www.kaggle.com/ahmedshahriarsakib/churn-prediction-ii-triple-boost-stacking-optuna)
-
-### This project also serves as assignments for the courses below - 
-1. [IBM Exploratory Data Analysis for Machine Learning](https://www.coursera.org/learn/ibm-exploratory-data-analysis-for-machine-learning?specialization=ibm-machine-learning)
-2. [IBM Supervised Machine Learning: Classification](https://www.coursera.org/learn/supervised-machine-learning-classification?specialization=ibm-machine-learning)
-
-## Summary
-
-* Dataset mostly has categorical variables
-* Data is not normally distributed, performed Nonparametric Statistical tests
-* Performed statistical hypothesis test to check correlation , multicollinearity
-* Imbalanced dataset, did experiment with different sampling techniques(e.g stratifying, imblearn - SMOTE etc)
-* Tuned Hyperparameters using Optuna
-* Performed single level Stacking Ensemble with Triple Gradient boosting algorithms and classic algorithms
-* Number of months the customer has stayed with the company (tenure) and the contract term of the customer (contract) are the most important features that have strong correlation with churn of the customer
-* Results from statiscial hypotheses testing reflects similarity with model feature importance
-* With 80/20 train/test split triple boosting stacking ensemble model achieved an AUC of ~0.85
-
-### Built With
-
+```python
+df = pd.read_csv("Your_New_Dataset.csv")
 ```
-optuna==2.10.0
-xgboost==0.90
-catboost==1.0.1
-lightgbm==2.2.3
-plotly==4.4.1
-scipy==1.7.1
-scikit-learn==0.22.2.post1
+
+## Installation
+
+### 1. Clone Repository
+
+```bash
+git clone <repository-url>
+cd Customer-Churn-Prediction
 ```
->>>>>>> ebe8f3ccae65efebe483bc3a8763c145a3a68998
+
+### 2. Create Virtual Environment
+
+**Windows**
+
+```bash
+py -3.10 -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+python3.10 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Install Jupyter Kernel
+
+```bash
+pip install ipykernel
+python -m ipykernel install --user --name=venv
+```
+
+## Running the Project Locally
+
+### 1. Start Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Alternatively, start JupyterLab:
+
+```bash
+jupyter lab
+```
+
+### 2. Open Notebook
+
+Open the following notebook:
+
+`Telco-Customer-Churn-Prediction.ipynb`
+
+### 3. Run All Cells
+
+Execute the notebook sequentially or click **Run All**.
+
+The notebook will:
+
+1. Load and preprocess the dataset
+2. Perform Exploratory Data Analysis (EDA)
+3. Apply feature engineering
+4. Train CatBoost and LightGBM models
+5. Tune hyperparameters using Optuna
+6. Evaluate model performance
+7. Generate churn predictions
+8. Display feature importance and visualizations
+
+## Model Evaluation Metrics
+
+The models are evaluated using the following metrics:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC Score
+- Average Precision Score
+- Precision-Recall Curve
+- Confusion Matrix
+
+### Performance Highlights
+
+| Metric | Performance |
+|---|---|
+| Accuracy | 80%+ |
+| ROC-AUC | 0.85+ |
+| Average Precision Score | 0.659 |
+
+## Key Business Insights
+
+1. **Contract Type:** Customers with month-to-month contracts are more likely to churn.
+2. **Customer Tenure:** Customers with shorter tenure have a higher probability of churn.
+3. **Monthly Charges:** Higher monthly charges can increase churn probability.
+4. **Online Security:** Customers without Online Security tend to exhibit higher churn rates.
+5. **Technical Support:** Customers without Tech Support show increased churn tendencies.
+6. **Value-Added Services:** Additional services can contribute to improved customer retention.
+
+### Business Recommendations
+
+- Identify and target high-risk customers with personalized retention offers.
+- Encourage long-term contracts through loyalty benefits.
+- Provide targeted discounts to customers with high monthly charges.
+- Promote additional services such as Online Security and Tech Support.
+- Monitor customer behavior to identify early churn indicators.
+
+## Project Outcomes
+
+- Developed machine learning models for customer churn prediction.
+- Identified important factors influencing customer churn.
+- Applied advanced Gradient Boosting algorithms.
+- Optimized model performance using Optuna.
+- Generated actionable business insights to improve customer retention.
