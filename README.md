@@ -133,7 +133,7 @@ df = pd.read_csv("Your_New_Dataset.csv")
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/vinay23is/Customer-Churn-Prediction-System
 cd Customer-Churn-Prediction
 ```
 
